@@ -14,7 +14,7 @@ DEFAULT_MODEL_PATH = "results/best_model.zip"
 DEFAULT_GUI = True
 DEFAULT_OBS = ObservationType('kin')
 DEFAULT_ACT = ActionType('one_d_rpm')
-DEFAULT_AGENTS = 2
+DEFAULT_AGENTS = 5
 DEFAULT_MA = False
 
 def play(model_path=DEFAULT_MODEL_PATH, multiagent=DEFAULT_MA, gui=DEFAULT_GUI):
@@ -23,7 +23,7 @@ def play(model_path=DEFAULT_MODEL_PATH, multiagent=DEFAULT_MA, gui=DEFAULT_GUI):
         print(f"[ERROR] Model file not found at: {model_path}")
         return
 
-    model = PPO.load(model_path)
+    model = PPO.load(model_path, device="cpu")
     print(f"[INFO] Loaded model from {model_path}")
 
     #### Create test environment ####

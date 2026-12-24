@@ -68,24 +68,31 @@ class MultiHoverAviary(BaseRLAviary):
                          obs=obs,
                          act=act
                          )
-        self.TARGET_POS = self.INIT_XYZS + np.array([[0,0,1/(i+1)] for i in range(num_drones)])
+        if num_drones == 5:
+            order = [5, 4, 1, 2, 3]
+            self.TARGET_POS = self.INIT_XYZS + np.array([[0, 0, 1/o] for o in order])
+        elif num_drones == 2:
+            order = [2, 1]
+            self.TARGET_POS = self.INIT_XYZS + np.array([[0, 0, 1/o] for o in order])
+        else:
+            self.TARGET_POS = self.INIT_XYZS + np.array([[0,0,1/(i+1)] for i in range(num_drones)])
 
     ################################################################################
     
     def _computeReward(self):
-        """Computes the current reward value.
-
-        Returns
-        -------
-        float
-            The reward.
-
-        """
         states = np.array([self._getDroneStateVector(i) for i in range(self.NUM_DRONES)])
         ret = 0
         for i in range(self.NUM_DRONES):
+            # Reward for staying near target
             ret += max(0, 2 - np.linalg.norm(self.TARGET_POS[i,:]-states[i][0:3])**4)
+            # Penalty for being too close to others
+            for j in range(self.NUM_DRONES):
+                if i != j:
+                    dist = np.linalg.norm(states[i][0:3] - states[j][0:3])
+                    if dist < 0.3:  # safety radius (meters)
+                        ret -= (0.3 - dist)**2 * 10  # strong penalty
         return ret
+
 
     ################################################################################
     

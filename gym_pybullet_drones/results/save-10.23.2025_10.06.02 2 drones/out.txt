@@ -1,0 +1,992 @@
+Eval num_timesteps=135000, episode_reward=929.48 +/- 0.56
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 929      |
+| time/              |          |
+|    total_timesteps | 135000   |
+---------------------------------
+Eval num_timesteps=136000, episode_reward=930.80 +/- 0.84
+Episode length: 242.00 +/- 0.00
+-----------------------------------------
+| eval/                   |             |
+|    mean_ep_length       | 242         |
+|    mean_reward          | 931         |
+| time/                   |             |
+|    total_timesteps      | 136000      |
+| train/                  |             |
+|    approx_kl            | 0.012608765 |
+|    clip_fraction        | 0.137       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.66       |
+|    explained_variance   | 0.6         |
+|    learning_rate        | 0.0003      |
+|    loss                 | 1.69        |
+|    n_updates            | 660         |
+|    policy_gradient_loss | -0.026      |
+|    std                  | 0.911       |
+|    value_loss           | 7.93        |
+-----------------------------------------
+Eval num_timesteps=137000, episode_reward=931.05 +/- 0.87
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 931      |
+| time/              |          |
+|    total_timesteps | 137000   |
+---------------------------------
+Eval num_timesteps=138000, episode_reward=924.43 +/- 0.75
+Episode length: 242.00 +/- 0.00
+------------------------------------------
+| eval/                   |              |
+|    mean_ep_length       | 242          |
+|    mean_reward          | 924          |
+| time/                   |              |
+|    total_timesteps      | 138000       |
+| train/                  |              |
+|    approx_kl            | 0.0131188575 |
+|    clip_fraction        | 0.151        |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -2.64        |
+|    explained_variance   | 0.774        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 1.38         |
+|    n_updates            | 670          |
+|    policy_gradient_loss | -0.0267      |
+|    std                  | 0.905        |
+|    value_loss           | 4.81         |
+------------------------------------------
+Eval num_timesteps=139000, episode_reward=923.50 +/- 0.96
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 924      |
+| time/              |          |
+|    total_timesteps | 139000   |
+---------------------------------
+Eval num_timesteps=140000, episode_reward=924.15 +/- 0.72
+Episode length: 242.00 +/- 0.00
+----------------------------------------
+| eval/                   |            |
+|    mean_ep_length       | 242        |
+|    mean_reward          | 924        |
+| time/                   |            |
+|    total_timesteps      | 140000     |
+| train/                  |            |
+|    approx_kl            | 0.01121917 |
+|    clip_fraction        | 0.131      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -2.63      |
+|    explained_variance   | 0.735      |
+|    learning_rate        | 0.0003     |
+|    loss                 | 1.68       |
+|    n_updates            | 680        |
+|    policy_gradient_loss | -0.0271    |
+|    std                  | 0.903      |
+|    value_loss           | 5.49       |
+----------------------------------------
+Eval num_timesteps=141000, episode_reward=925.10 +/- 0.61
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 925      |
+| time/              |          |
+|    total_timesteps | 141000   |
+---------------------------------
+Eval num_timesteps=142000, episode_reward=937.22 +/- 0.61
+Episode length: 242.00 +/- 0.00
+-----------------------------------------
+| eval/                   |             |
+|    mean_ep_length       | 242         |
+|    mean_reward          | 937         |
+| time/                   |             |
+|    total_timesteps      | 142000      |
+| train/                  |             |
+|    approx_kl            | 0.011782205 |
+|    clip_fraction        | 0.135       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.63       |
+|    explained_variance   | 0.854       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 0.94        |
+|    n_updates            | 690         |
+|    policy_gradient_loss | -0.0248     |
+|    std                  | 0.9         |
+|    value_loss           | 3.22        |
+-----------------------------------------
+New best mean reward!
+Eval num_timesteps=143000, episode_reward=935.53 +/- 0.56
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 936      |
+| time/              |          |
+|    total_timesteps | 143000   |
+---------------------------------
+Eval num_timesteps=144000, episode_reward=933.29 +/- 1.01
+Episode length: 242.00 +/- 0.00
+------------------------------------------
+| eval/                   |              |
+|    mean_ep_length       | 242          |
+|    mean_reward          | 933          |
+| time/                   |              |
+|    total_timesteps      | 144000       |
+| train/                  |              |
+|    approx_kl            | 0.0070397966 |
+|    clip_fraction        | 0.0536       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -2.62        |
+|    explained_variance   | 0.764        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 2.83         |
+|    n_updates            | 700          |
+|    policy_gradient_loss | -0.0112      |
+|    std                  | 0.897        |
+|    value_loss           | 8.75         |
+------------------------------------------
+Eval num_timesteps=145000, episode_reward=933.13 +/- 1.01
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 933      |
+| time/              |          |
+|    total_timesteps | 145000   |
+---------------------------------
+Eval num_timesteps=146000, episode_reward=934.28 +/- 0.89
+Episode length: 242.00 +/- 0.00
+-----------------------------------------
+| eval/                   |             |
+|    mean_ep_length       | 242         |
+|    mean_reward          | 934         |
+| time/                   |             |
+|    total_timesteps      | 146000      |
+| train/                  |             |
+|    approx_kl            | 0.008321034 |
+|    clip_fraction        | 0.0657      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.62       |
+|    explained_variance   | -0.013      |
+|    learning_rate        | 0.0003      |
+|    loss                 | 20          |
+|    n_updates            | 710         |
+|    policy_gradient_loss | -0.0106     |
+|    std                  | 0.897       |
+|    value_loss           | 46.5        |
+-----------------------------------------
+Eval num_timesteps=147000, episode_reward=934.69 +/- 0.81
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 935      |
+| time/              |          |
+|    total_timesteps | 147000   |
+---------------------------------
+Eval num_timesteps=148000, episode_reward=934.68 +/- 0.89
+Episode length: 242.00 +/- 0.00
+-----------------------------------------
+| eval/                   |             |
+|    mean_ep_length       | 242         |
+|    mean_reward          | 935         |
+| time/                   |             |
+|    total_timesteps      | 148000      |
+| train/                  |             |
+|    approx_kl            | 0.019035978 |
+|    clip_fraction        | 0.197       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.61       |
+|    explained_variance   | 0.691       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 1.21        |
+|    n_updates            | 720         |
+|    policy_gradient_loss | -0.0271     |
+|    std                  | 0.888       |
+|    value_loss           | 2.59        |
+-----------------------------------------
+Eval num_timesteps=149000, episode_reward=935.12 +/- 1.34
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 935      |
+| time/              |          |
+|    total_timesteps | 149000   |
+---------------------------------
+Eval num_timesteps=150000, episode_reward=938.26 +/- 0.58
+Episode length: 242.00 +/- 0.00
+-----------------------------------------
+| eval/                   |             |
+|    mean_ep_length       | 242         |
+|    mean_reward          | 938         |
+| time/                   |             |
+|    total_timesteps      | 150000      |
+| train/                  |             |
+|    approx_kl            | 0.018012835 |
+|    clip_fraction        | 0.194       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.6        |
+|    explained_variance   | 0.818       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 0.311       |
+|    n_updates            | 730         |
+|    policy_gradient_loss | -0.0254     |
+|    std                  | 0.888       |
+|    value_loss           | 2.05        |
+-----------------------------------------
+New best mean reward!
+Eval num_timesteps=151000, episode_reward=938.97 +/- 0.73
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 939      |
+| time/              |          |
+|    total_timesteps | 151000   |
+---------------------------------
+New best mean reward!
+Eval num_timesteps=152000, episode_reward=941.72 +/- 1.53
+Episode length: 242.00 +/- 0.00
+-----------------------------------------
+| eval/                   |             |
+|    mean_ep_length       | 242         |
+|    mean_reward          | 942         |
+| time/                   |             |
+|    total_timesteps      | 152000      |
+| train/                  |             |
+|    approx_kl            | 0.012826106 |
+|    clip_fraction        | 0.141       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.6        |
+|    explained_variance   | 0.826       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 0.445       |
+|    n_updates            | 740         |
+|    policy_gradient_loss | -0.0236     |
+|    std                  | 0.887       |
+|    value_loss           | 1.34        |
+-----------------------------------------
+New best mean reward!
+Eval num_timesteps=153000, episode_reward=941.32 +/- 0.99
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 941      |
+| time/              |          |
+|    total_timesteps | 153000   |
+---------------------------------
+Eval num_timesteps=154000, episode_reward=942.41 +/- 1.43
+Episode length: 242.00 +/- 0.00
+----------------------------------------
+| eval/                   |            |
+|    mean_ep_length       | 242        |
+|    mean_reward          | 942        |
+| time/                   |            |
+|    total_timesteps      | 154000     |
+| train/                  |            |
+|    approx_kl            | 0.01360696 |
+|    clip_fraction        | 0.151      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -2.59      |
+|    explained_variance   | 0.94       |
+|    learning_rate        | 0.0003     |
+|    loss                 | 0.19       |
+|    n_updates            | 750        |
+|    policy_gradient_loss | -0.0287    |
+|    std                  | 0.887      |
+|    value_loss           | 0.74       |
+----------------------------------------
+New best mean reward!
+Eval num_timesteps=155000, episode_reward=942.50 +/- 1.41
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 942      |
+| time/              |          |
+|    total_timesteps | 155000   |
+---------------------------------
+New best mean reward!
+Eval num_timesteps=156000, episode_reward=939.27 +/- 1.99
+Episode length: 242.00 +/- 0.00
+-----------------------------------------
+| eval/                   |             |
+|    mean_ep_length       | 242         |
+|    mean_reward          | 939         |
+| time/                   |             |
+|    total_timesteps      | 156000      |
+| train/                  |             |
+|    approx_kl            | 0.015520053 |
+|    clip_fraction        | 0.172       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.58       |
+|    explained_variance   | 0.951       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 0.273       |
+|    n_updates            | 760         |
+|    policy_gradient_loss | -0.0256     |
+|    std                  | 0.881       |
+|    value_loss           | 0.67        |
+-----------------------------------------
+Eval num_timesteps=157000, episode_reward=939.38 +/- 1.66
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 939      |
+| time/              |          |
+|    total_timesteps | 157000   |
+---------------------------------
+Eval num_timesteps=158000, episode_reward=940.86 +/- 1.70
+Episode length: 242.00 +/- 0.00
+-----------------------------------------
+| eval/                   |             |
+|    mean_ep_length       | 242         |
+|    mean_reward          | 941         |
+| time/                   |             |
+|    total_timesteps      | 158000      |
+| train/                  |             |
+|    approx_kl            | 0.013019556 |
+|    clip_fraction        | 0.161       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.55       |
+|    explained_variance   | 0.938       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 0.181       |
+|    n_updates            | 770         |
+|    policy_gradient_loss | -0.0261     |
+|    std                  | 0.863       |
+|    value_loss           | 0.63        |
+-----------------------------------------
+Eval num_timesteps=159000, episode_reward=941.59 +/- 1.96
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 942      |
+| time/              |          |
+|    total_timesteps | 159000   |
+---------------------------------
+Eval num_timesteps=160000, episode_reward=944.57 +/- 1.14
+Episode length: 242.00 +/- 0.00
+----------------------------------------
+| eval/                   |            |
+|    mean_ep_length       | 242        |
+|    mean_reward          | 945        |
+| time/                   |            |
+|    total_timesteps      | 160000     |
+| train/                  |            |
+|    approx_kl            | 0.01276635 |
+|    clip_fraction        | 0.126      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -2.53      |
+|    explained_variance   | 0.96       |
+|    learning_rate        | 0.0003     |
+|    loss                 | 0.135      |
+|    n_updates            | 780        |
+|    policy_gradient_loss | -0.0229    |
+|    std                  | 0.857      |
+|    value_loss           | 0.388      |
+----------------------------------------
+New best mean reward!
+Eval num_timesteps=161000, episode_reward=945.54 +/- 1.32
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 946      |
+| time/              |          |
+|    total_timesteps | 161000   |
+---------------------------------
+New best mean reward!
+Eval num_timesteps=162000, episode_reward=936.99 +/- 4.09
+Episode length: 242.00 +/- 0.00
+----------------------------------------
+| eval/                   |            |
+|    mean_ep_length       | 242        |
+|    mean_reward          | 937        |
+| time/                   |            |
+|    total_timesteps      | 162000     |
+| train/                  |            |
+|    approx_kl            | 0.01496066 |
+|    clip_fraction        | 0.165      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -2.51      |
+|    explained_variance   | 0.966      |
+|    learning_rate        | 0.0003     |
+|    loss                 | 0.081      |
+|    n_updates            | 790        |
+|    policy_gradient_loss | -0.0238    |
+|    std                  | 0.846      |
+|    value_loss           | 0.425      |
+----------------------------------------
+Eval num_timesteps=163000, episode_reward=934.22 +/- 0.42
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 934      |
+| time/              |          |
+|    total_timesteps | 163000   |
+---------------------------------
+Eval num_timesteps=164000, episode_reward=922.34 +/- 2.59
+Episode length: 242.00 +/- 0.00
+-----------------------------------------
+| eval/                   |             |
+|    mean_ep_length       | 242         |
+|    mean_reward          | 922         |
+| time/                   |             |
+|    total_timesteps      | 164000      |
+| train/                  |             |
+|    approx_kl            | 0.013014997 |
+|    clip_fraction        | 0.147       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.49       |
+|    explained_variance   | 0.948       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 0.0738      |
+|    n_updates            | 800         |
+|    policy_gradient_loss | -0.0256     |
+|    std                  | 0.838       |
+|    value_loss           | 0.42        |
+-----------------------------------------
+Eval num_timesteps=165000, episode_reward=923.11 +/- 1.98
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 923      |
+| time/              |          |
+|    total_timesteps | 165000   |
+---------------------------------
+Eval num_timesteps=166000, episode_reward=935.37 +/- 0.97
+Episode length: 242.00 +/- 0.00
+-----------------------------------------
+| eval/                   |             |
+|    mean_ep_length       | 242         |
+|    mean_reward          | 935         |
+| time/                   |             |
+|    total_timesteps      | 166000      |
+| train/                  |             |
+|    approx_kl            | 0.016999502 |
+|    clip_fraction        | 0.164       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.48       |
+|    explained_variance   | 0.955       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 0.178       |
+|    n_updates            | 810         |
+|    policy_gradient_loss | -0.023      |
+|    std                  | 0.84        |
+|    value_loss           | 0.407       |
+-----------------------------------------
+Eval num_timesteps=167000, episode_reward=938.09 +/- 2.41
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 938      |
+| time/              |          |
+|    total_timesteps | 167000   |
+---------------------------------
+Eval num_timesteps=168000, episode_reward=940.51 +/- 2.77
+Episode length: 242.00 +/- 0.00
+----------------------------------------
+| eval/                   |            |
+|    mean_ep_length       | 242        |
+|    mean_reward          | 941        |
+| time/                   |            |
+|    total_timesteps      | 168000     |
+| train/                  |            |
+|    approx_kl            | 0.01516718 |
+|    clip_fraction        | 0.167      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -2.49      |
+|    explained_variance   | 0.961      |
+|    learning_rate        | 0.0003     |
+|    loss                 | 0.0655     |
+|    n_updates            | 820        |
+|    policy_gradient_loss | -0.0258    |
+|    std                  | 0.841      |
+|    value_loss           | 0.328      |
+----------------------------------------
+Eval num_timesteps=169000, episode_reward=942.51 +/- 0.31
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 943      |
+| time/              |          |
+|    total_timesteps | 169000   |
+---------------------------------
+Eval num_timesteps=170000, episode_reward=945.27 +/- 0.65
+Episode length: 242.00 +/- 0.00
+-----------------------------------------
+| eval/                   |             |
+|    mean_ep_length       | 242         |
+|    mean_reward          | 945         |
+| time/                   |             |
+|    total_timesteps      | 170000      |
+| train/                  |             |
+|    approx_kl            | 0.015267996 |
+|    clip_fraction        | 0.169       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.47       |
+|    explained_variance   | 0.963       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 0.0234      |
+|    n_updates            | 830         |
+|    policy_gradient_loss | -0.0275     |
+|    std                  | 0.831       |
+|    value_loss           | 0.264       |
+-----------------------------------------
+Eval num_timesteps=171000, episode_reward=946.05 +/- 0.63
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 946      |
+| time/              |          |
+|    total_timesteps | 171000   |
+---------------------------------
+New best mean reward!
+Eval num_timesteps=172000, episode_reward=945.75 +/- 0.15
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 946      |
+| time/              |          |
+|    total_timesteps | 172000   |
+---------------------------------
+Eval num_timesteps=173000, episode_reward=945.75 +/- 0.57
+Episode length: 242.00 +/- 0.00
+---------------------------------------
+| eval/                   |           |
+|    mean_ep_length       | 242       |
+|    mean_reward          | 946       |
+| time/                   |           |
+|    total_timesteps      | 173000    |
+| train/                  |           |
+|    approx_kl            | 0.0125645 |
+|    clip_fraction        | 0.147     |
+|    clip_range           | 0.2       |
+|    entropy_loss         | -2.46     |
+|    explained_variance   | 0.978     |
+|    learning_rate        | 0.0003    |
+|    loss                 | 0.0241    |
+|    n_updates            | 840       |
+|    policy_gradient_loss | -0.0257   |
+|    std                  | 0.83      |
+|    value_loss           | 0.138     |
+---------------------------------------
+Eval num_timesteps=174000, episode_reward=946.20 +/- 2.23
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 946      |
+| time/              |          |
+|    total_timesteps | 174000   |
+---------------------------------
+New best mean reward!
+Eval num_timesteps=175000, episode_reward=948.16 +/- 1.18
+Episode length: 242.00 +/- 0.00
+-----------------------------------------
+| eval/                   |             |
+|    mean_ep_length       | 242         |
+|    mean_reward          | 948         |
+| time/                   |             |
+|    total_timesteps      | 175000      |
+| train/                  |             |
+|    approx_kl            | 0.011514682 |
+|    clip_fraction        | 0.146       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.44       |
+|    explained_variance   | 0.98        |
+|    learning_rate        | 0.0003      |
+|    loss                 | 0.0136      |
+|    n_updates            | 850         |
+|    policy_gradient_loss | -0.0284     |
+|    std                  | 0.819       |
+|    value_loss           | 0.126       |
+-----------------------------------------
+New best mean reward!
+Eval num_timesteps=176000, episode_reward=948.10 +/- 1.26
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 948      |
+| time/              |          |
+|    total_timesteps | 176000   |
+---------------------------------
+Eval num_timesteps=177000, episode_reward=948.97 +/- 0.20
+Episode length: 242.00 +/- 0.00
+-----------------------------------------
+| eval/                   |             |
+|    mean_ep_length       | 242         |
+|    mean_reward          | 949         |
+| time/                   |             |
+|    total_timesteps      | 177000      |
+| train/                  |             |
+|    approx_kl            | 0.014878128 |
+|    clip_fraction        | 0.174       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.42       |
+|    explained_variance   | 0.98        |
+|    learning_rate        | 0.0003      |
+|    loss                 | -0.00752    |
+|    n_updates            | 860         |
+|    policy_gradient_loss | -0.0296     |
+|    std                  | 0.805       |
+|    value_loss           | 0.0985      |
+-----------------------------------------
+New best mean reward!
+Eval num_timesteps=178000, episode_reward=948.89 +/- 0.04
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 949      |
+| time/              |          |
+|    total_timesteps | 178000   |
+---------------------------------
+Eval num_timesteps=179000, episode_reward=948.76 +/- 0.17
+Episode length: 242.00 +/- 0.00
+-----------------------------------------
+| eval/                   |             |
+|    mean_ep_length       | 242         |
+|    mean_reward          | 949         |
+| time/                   |             |
+|    total_timesteps      | 179000      |
+| train/                  |             |
+|    approx_kl            | 0.013861023 |
+|    clip_fraction        | 0.162       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.38       |
+|    explained_variance   | 0.987       |
+|    learning_rate        | 0.0003      |
+|    loss                 | -0.00298    |
+|    n_updates            | 870         |
+|    policy_gradient_loss | -0.0291     |
+|    std                  | 0.794       |
+|    value_loss           | 0.0855      |
+-----------------------------------------
+Eval num_timesteps=180000, episode_reward=948.72 +/- 0.23
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 949      |
+| time/              |          |
+|    total_timesteps | 180000   |
+---------------------------------
+Eval num_timesteps=181000, episode_reward=943.33 +/- 1.34
+Episode length: 242.00 +/- 0.00
+----------------------------------------
+| eval/                   |            |
+|    mean_ep_length       | 242        |
+|    mean_reward          | 943        |
+| time/                   |            |
+|    total_timesteps      | 181000     |
+| train/                  |            |
+|    approx_kl            | 0.02106089 |
+|    clip_fraction        | 0.191      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -2.35      |
+|    explained_variance   | 0.991      |
+|    learning_rate        | 0.0003     |
+|    loss                 | -0.0363    |
+|    n_updates            | 880        |
+|    policy_gradient_loss | -0.0305    |
+|    std                  | 0.779      |
+|    value_loss           | 0.0424     |
+----------------------------------------
+Eval num_timesteps=182000, episode_reward=942.62 +/- 0.00
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 943      |
+| time/              |          |
+|    total_timesteps | 182000   |
+---------------------------------
+Eval num_timesteps=183000, episode_reward=943.54 +/- 0.23
+Episode length: 242.00 +/- 0.00
+-----------------------------------------
+| eval/                   |             |
+|    mean_ep_length       | 242         |
+|    mean_reward          | 944         |
+| time/                   |             |
+|    total_timesteps      | 183000      |
+| train/                  |             |
+|    approx_kl            | 0.021592025 |
+|    clip_fraction        | 0.197       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.31       |
+|    explained_variance   | 0.991       |
+|    learning_rate        | 0.0003      |
+|    loss                 | -0.0173     |
+|    n_updates            | 890         |
+|    policy_gradient_loss | -0.0279     |
+|    std                  | 0.765       |
+|    value_loss           | 0.0505      |
+-----------------------------------------
+Eval num_timesteps=184000, episode_reward=943.69 +/- 0.00
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 944      |
+| time/              |          |
+|    total_timesteps | 184000   |
+---------------------------------
+Eval num_timesteps=185000, episode_reward=948.48 +/- 1.50
+Episode length: 242.00 +/- 0.00
+-----------------------------------------
+| eval/                   |             |
+|    mean_ep_length       | 242         |
+|    mean_reward          | 948         |
+| time/                   |             |
+|    total_timesteps      | 185000      |
+| train/                  |             |
+|    approx_kl            | 0.018352687 |
+|    clip_fraction        | 0.195       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.27       |
+|    explained_variance   | 0.996       |
+|    learning_rate        | 0.0003      |
+|    loss                 | -0.0279     |
+|    n_updates            | 900         |
+|    policy_gradient_loss | -0.0242     |
+|    std                  | 0.748       |
+|    value_loss           | 0.0284      |
+-----------------------------------------
+Eval num_timesteps=186000, episode_reward=949.31 +/- 0.41
+Episode length: 242.00 +/- 0.00
+---------------------------------
+| eval/              |          |
+|    mean_ep_length  | 242      |
+|    mean_reward     | 949      |
+| time/              |          |
+|    total_timesteps | 186000   |
+---------------------------------
+New best mean reward!
+Eval num_timesteps=187000, episode_reward=949.94 +/- 0.44
+Episode length: 242.00 +/- 0.00
+-----------------------------------------
+| eval/                   |             |
+|    mean_ep_length       | 242         |
+|    mean_reward          | 950         |
+| time/                   |             |
+|    total_timesteps      | 187000      |
+| train/                  |             |
+|    approx_kl            | 0.016168699 |
+|    clip_fraction        | 0.168       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.22       |
+|    explained_variance   | 0.995       |
+|    learning_rate        | 0.0003      |
+|    loss                 | -0.0284     |
+|    n_updates            | 910         |
+|    policy_gradient_loss | -0.023      |
+|    std                  | 0.73        |
+|    value_loss           | 0.0255      |
+-----------------------------------------
+New best mean reward!
+Stopping training because the mean reward 949.94  is above the threshold 949.5
+results\save-10.23.2025_10.06.02
+1000,720.4090802669525
+2000,720.4188251495361
+3000,818.9341857433319
+4000,816.1601943969727
+5000,836.0029926300049
+6000,832.9755940437317
+7000,861.8323640823364
+8000,860.4347066879272
+9000,806.6386375427246
+10000,807.1522521972656
+11000,876.5600252151489
+12000,873.5476605892181
+13000,881.8223266601562
+14000,882.1352698802948
+15000,585.4232981204987
+16000,570.3517422676086
+17000,440.9035840034485
+18000,434.47747778892517
+19000,382.65497946739197
+20000,382.6239085197449
+21000,432.4228084087372
+22000,432.49910068511963
+23000,537.0276288986206
+24000,537.2103791236877
+25000,567.3610286712646
+26000,570.7500562667847
+27000,516.3542990684509
+28000,513.2808275222778
+29000,599.8945655822754
+30000,609.5486085414886
+31000,511.5272512435913
+32000,505.55372965335846
+33000,366.77620005607605
+34000,370.9332607984543
+35000,428.1384000778198
+36000,472.9179673194885
+37000,470.60968804359436
+38000,540.472549200058
+39000,466.3023738861084
+40000,430.75649321079254
+41000,426.5823394060135
+42000,467.17174780368805
+43000,459.78517842292786
+44000,402.11612462997437
+45000,445.18180203437805
+46000,462.7320544719696
+47000,471.7898418903351
+48000,485.63506174087524
+49000,485.59079241752625
+50000,547.7992370128632
+51000,484.1106164455414
+52000,892.8538808822632
+53000,850.22767162323
+54000,436.9924440383911
+55000,420.1213140487671
+56000,469.3748276233673
+57000,465.8616271018982
+58000,433.21337842941284
+59000,540.9519219398499
+60000,460.34545373916626
+61000,469.3974800109863
+62000,465.22587728500366
+63000,428.6902883052826
+64000,380.3385603427887
+65000,373.3243751525879
+66000,369.0497603416443
+67000,401.0472664833069
+68000,395.8413016796112
+69000,358.65824270248413
+70000,362.6822338104248
+71000,387.6916174888611
+72000,355.9489371776581
+73000,351.10876059532166
+74000,335.22758650779724
+75000,347.3086380958557
+76000,366.6749951839447
+77000,384.9009280204773
+78000,428.8944411277771
+79000,410.75423192977905
+80000,355.11942529678345
+81000,348.31123185157776
+82000,383.88902974128723
+83000,378.91680693626404
+84000,386.0174033641815
+85000,363.66941237449646
+86000,388.36013197898865
+87000,352.8911998271942
+88000,362.89752554893494
+89000,344.9443452358246
+90000,344.4875144958496
+91000,385.8167324066162
+92000,357.1675956249237
+93000,384.4664614200592
+94000,370.5435574054718
+95000,438.19428515434265
+96000,411.47211599349976
+97000,429.84046363830566
+98000,414.682005405426
+99000,464.7521286010742
+100000,449.65540862083435
+101000,436.99508905410767
+102000,492.0989782810211
+103000,893.7764527797699
+104000,526.6291793584824
+105000,903.6484839916229
+106000,847.3829597234726
+107000,562.4784300327301
+108000,887.9398746490479
+109000,879.1711146831512
+110000,892.6938755512238
+111000,488.00509810447693
+112000,872.1962466239929
+113000,545.8870474100113
+114000,911.5909097194672
+115000,893.6315271854401
+116000,465.45107412338257
+117000,927.2605051994324
+118000,916.684089422226
+119000,914.7267735004425
+120000,917.2459926605225
+121000,929.740163564682
+122000,930.5557918548584
+123000,925.4769017696381
+124000,923.9074873924255
+125000,922.9700202941895
+126000,923.0913672447205
+127000,924.6390285491943
+128000,924.7847371101379
+129000,926.9683866500854
+130000,932.8919386863708
+131000,931.1060967445374
+132000,932.144778251648
+133000,932.2768261432648
+134000,927.9942314624786
+135000,929.4570708274841
+136000,931.5990154743195
+137000,930.4096608161926
+138000,924.725994348526
+139000,922.8395323753357
+140000,924.9406719207764
+141000,924.9316041469574
+142000,937.9213774204254
+143000,936.4329261779785
+144000,931.8418793678284
+145000,931.7139627933502
+146000,933.1630444526672
+147000,934.2237572669983
+148000,935.1605217456818
+149000,936.4721314907074
+150000,939.2379338741302
+151000,937.7546625137329
+152000,942.5262141227722
+153000,940.3978097438812
+154000,943.4143757820129
+155000,943.8019006252289
+156000,940.6296310424805
+157000,937.770103931427
+158000,938.2566392421722
+159000,939.177440404892
+160000,943.3795282840729
+161000,946.4037187099457
+162000,944.3128988742828
+163000,934.251481294632
+164000,923.7282302379608
+165000,926.6166543960571
+166000,935.4477093219757
+167000,942.1924867630005
+168000,935.6471462249756
+169000,942.5830962657928
+170000,944.8123800754547
+171000,947.2158200740814
+172000,945.5646333694458
+173000,946.1865830421448
+174000,946.6166360378265
+175000,949.4407000541687
+176000,947.702654838562
+177000,949.3593599796295
+178000,948.9590306282043
+179000,949.0025060176849
+180000,948.79958152771
+181000,946.0064551830292
+182000,942.6222453117371
+183000,943.0969090461731
+184000,943.6873605251312
+185000,945.5873284339905
+186000,949.6488814353943
+187000,949.0580451488495
